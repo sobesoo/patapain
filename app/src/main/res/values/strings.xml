@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PATAPAIN</string>
+    <string name="tab_configurator">Configurateur</string>
+    <string name="tab_live_planning">Mode Cuisine</string>
+    <string name="tab_journal">Carnet</string>
+    <string name="tab_encyclopedia">Encyclopédie</string>
+    <string name="notification_channel_name">Alertes de panification</string>
+    <string name="notification_channel_desc">Minuteurs d\'étapes, rabats, préchauffage et cuisson PATAPAIN</string>
+</resources>

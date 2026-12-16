@@ -1,0 +1,22 @@
+{
+  "name": "patapain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PATAPAIN - Simulateur et guide interactif de panification sur mesure avec base de données JSON.",
+  "scripts": {
+    "build": "./gradlew assembleDebug",
+    "test": "./gradlew :app:testDebugUnitTest",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.38.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.0"
+  },
+  "patapain": {
+    "databaseSource": "app/src/main/assets/patapain_database.json",
+    "runtimeDatabaseFile": "patapain_database.json"
+  }
+}

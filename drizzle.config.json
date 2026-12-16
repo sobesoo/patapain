@@ -1,0 +1,10 @@
+{
+  "schema": "./app/src/main/assets/patapain_database.json",
+  "out": "./drizzle",
+  "dialect": "sqlite",
+  "dbCredentials": {
+    "url": "./app/src/main/assets/patapain_database.json"
+  },
+  "verbose": true,
+  "strict": true
+}
